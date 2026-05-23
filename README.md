@@ -42,8 +42,8 @@ Community-first validator operation. Clear guides, fast updates, and transparent
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=MictoNode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MictoNode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0f1e&title_color=00d4ff&text_color=c9d1d9" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MictoNode&theme=tokyonight" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MictoNode&theme=tokyonight" />
 
 </div>
 
