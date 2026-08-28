@@ -24,7 +24,6 @@ Community-first validator operation. Clear guides, fast updates, and transparent
 |---|---|
 | 🟣 **Monad** | Active validator — Soon! |
 | ⚛️ **AtomOne** | Active validator |
-| 🎵 **Symphony** | Active validator |
 | 🔐 **Warden Protocol** | Active validator |
 
 ### 🟡 Testnet
