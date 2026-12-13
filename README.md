@@ -24,7 +24,7 @@ Community-first validator operation. Clear guides, fast updates, and transparent
 |---|---|
 | 🟣 **Monad** | Active validator — Soon! |
 | ⚛️ **AtomOne** | Active validator |
-| 🔐 **Warden Protocol** | Active validator |
+| 🌿 **Gno.land** | Active validator |
 
 ### 🟡 Testnet
 
@@ -32,8 +32,7 @@ Community-first validator operation. Clear guides, fast updates, and transparent
 |---|---|
 | 🌿 **Gno.land** | ✅ Active |
 | 🟣 **Monad** | ✅ Active |
-| 🤖 **Republic AI** | ✅ Active |
-| 🔐 **Warden Protocol** | ✅ Active |
+| 🤖 **Worrell** | ✅ Active |
 
 ---
 
